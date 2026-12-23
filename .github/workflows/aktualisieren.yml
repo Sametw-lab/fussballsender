@@ -1,0 +1,62 @@
+name: Spiele aktualisieren
+on:
+  schedule:
+    - cron: '23 */4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['web/index.html', 'sammeln.py', 'fest.json', 'kanaele.xml', '.github/workflows/aktualisieren.yml']
+concurrency:
+  group: aktualisieren
+permissions: {}
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: TV-Programm holen
+        continue-on-error: true
+        run: |
+          git clone --depth 1 -q https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg
+          npm install --no-audit --no-fund --loglevel=error
+          npm run grab -- --channels="$GITHUB_WORKSPACE/kanaele.xml" --output="$GITHUB_WORKSPACE/guide.xml" --days=7 --maxConnections=2 | tail -5
+      - name: Spiele sammeln
+        run: python3 sammeln.py
+      - uses: actions/upload-artifact@v4
+        with: { name: spiele, path: web/spiele.json }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web }
+  merken:
+    needs: sammeln
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: spiele, path: web }
+      - run: |
+          git config user.name "Fussballsender Automatik"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/spiele.json
+          git commit -qm "Spiele aktualisiert" || exit 0
+          git pull -q --rebase origin main && git push -q
+  veroeffentlichen:
+    needs: sammeln
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

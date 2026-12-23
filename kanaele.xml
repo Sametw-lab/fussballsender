@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="web.magentatv.de" site_id="637" lang="de" xmltv_id="">Sky Sport Kompakt 1</channel>
+  <channel site="web.magentatv.de" site_id="5554" lang="de" xmltv_id="">Sky Sport 10</channel>
+  <channel site="web.magentatv.de" site_id="5555" lang="de" xmltv_id="">Sky Sport Premier League</channel>
+  <channel site="web.magentatv.de" site_id="5556" lang="de" xmltv_id="">Sky Sport Mix</channel>
+  <channel site="web.magentatv.de" site_id="5557" lang="de" xmltv_id="">Sky Sport Bundesliga 10</channel>
+  <channel site="web.magentatv.de" site_id="5558" lang="de" xmltv_id="">Sky Sport Golf</channel>
+  <channel site="web.magentatv.de" site_id="31" lang="de" xmltv_id="SkySport1.de@SD">Sky Sport Top Event</channel>
+  <channel site="web.magentatv.de" site_id="198" lang="de" xmltv_id="SkySport2.de@SD">Sky Sport Tennis</channel>
+  <channel site="web.magentatv.de" site_id="192" lang="de" xmltv_id="SkySport3.de@SD">Sky Sport 1</channel>
+  <channel site="web.magentatv.de" site_id="212" lang="de" xmltv_id="SkySport4.de@SD">Sky Sport 2</channel>
+  <channel site="web.magentatv.de" site_id="189" lang="de" xmltv_id="SkySport5.de@SD">Sky Sport 3</channel>
+  <channel site="web.magentatv.de" site_id="111" lang="de" xmltv_id="SkySport6.de@SD">Sky Sport 4</channel>
+  <channel site="web.magentatv.de" site_id="114" lang="de" xmltv_id="SkySport7.de@SD">Sky Sport 5</channel>
+  <channel site="web.magentatv.de" site_id="113" lang="de" xmltv_id="SkySport8.de@SD">Sky Sport 6</channel>
+  <channel site="web.magentatv.de" site_id="127" lang="de" xmltv_id="SkySport9.de@SD">Sky Sport 7</channel>
+  <channel site="web.magentatv.de" site_id="261" lang="de" xmltv_id="SkySport10.de@SD">Sky Sport 8</channel>
+  <channel site="web.magentatv.de" site_id="187" lang="de" xmltv_id="SkySport11.de@SD">Sky Sport 9</channel>
+  <channel site="web.magentatv.de" site_id="42" lang="de" xmltv_id="SkySportBundesliga1.de@SD">Sky Sport Bundesliga</channel>
+  <channel site="web.magentatv.de" site_id="206" lang="de" xmltv_id="SkySportBundesliga2.de@SD">Sky Sport Bundesliga 1</channel>
+  <channel site="web.magentatv.de" site_id="211" lang="de" xmltv_id="SkySportBundesliga3.de@SD">Sky Sport Bundesliga 2</channel>
+  <channel site="web.magentatv.de" site_id="199" lang="de" xmltv_id="SkySportBundesliga4.de@SD">Sky Sport Bundesliga 3</channel>
+  <channel site="web.magentatv.de" site_id="232" lang="de" xmltv_id="SkySportBundesliga5.de@SD">Sky Sport Bundesliga 4</channel>
+  <channel site="web.magentatv.de" site_id="234" lang="de" xmltv_id="SkySportBundesliga6.de@SD">Sky Sport Bundesliga 5</channel>
+  <channel site="web.magentatv.de" site_id="231" lang="de" xmltv_id="SkySportBundesliga7.de@SD">Sky Sport Bundesliga 6</channel>
+  <channel site="web.magentatv.de" site_id="258" lang="de" xmltv_id="SkySportBundesliga8.de@SD">Sky Sport Bundesliga 7</channel>
+  <channel site="web.magentatv.de" site_id="219" lang="de" xmltv_id="SkySportBundesliga9.de@SD">Sky Sport Bundesliga 8</channel>
+  <channel site="web.magentatv.de" site_id="237" lang="de" xmltv_id="SkySportBundesliga10.de@SD">Sky Sport Bundesliga 9</channel>
+  <channel site="web.magentatv.de" site_id="4889" lang="de" xmltv_id="SkySportF1.de@SD">Sky Sport F1</channel>
+  <channel site="web.magentatv.de" site_id="190" lang="de" xmltv_id="SkySportNews.de@SD">Sky Sport News</channel>
+  <channel site="web.magentatv.de" site_id="44" lang="de" xmltv_id="Sport1Plus.de@SD">Sportdigital1+</channel>
+  <channel site="web.magentatv.de" site_id="194" lang="de" xmltv_id="SportdigitalFUSSBALL.de@SD">SPORTDIGITAL FUSSBALL</channel>
+</channels>

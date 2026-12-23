@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Fußballsender</title>
+<meta name="description" content="Welches Fußballspiel läuft live auf welchem Sender? Ligen und Pokale auf einen Blick.">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-180.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Fußballsender"><meta name="theme-color" content="#082b1a">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#0c3b24;--deep:#082b1a;--ink:#fff;--soft:#b9d8c5;--line:#2f6a49;--card:#ffd92e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;overflow-x:clip}
+h1,h2,.t{font-family:"Avenir Next Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+main,header>div{max-width:760px;margin:auto;padding-inline:16px}
+button{font:500 16px system-ui,sans-serif;min-height:44px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:0 16px}
+button[aria-pressed=true]{background:var(--card);color:#1c1a00;border-color:var(--card)}
+:focus-visible{outline:3px solid var(--card);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep);padding:24px 0 18px;position:relative;overflow:hidden}
+header svg{position:absolute;right:-60px;top:-50px;width:260px;opacity:.55}
+header>div{position:relative}
+h1{font-size:44px;font-weight:700}
+header p{margin:6px 0 16px;color:var(--soft)}
+.f{display:flex;flex-wrap:wrap;gap:8px}.f+.f{margin-top:8px}.f:empty{display:none}
+@media(max-width:700px){.f{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px;scrollbar-width:none}.f button{flex:none}}
+.f button{padding:0 14px}
+</style>
+<header><svg viewBox="0 0 200 200" fill="none" stroke="#2f6a49" stroke-width="3" aria-hidden="true"><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="4" fill="#2f6a49"/><path d="M0 100H200"/></svg>
+<div><h1>Fußballsender</h1><p id="stand">Spiele werden geladen</p>
+<div class="f" id="ligen" role="group" aria-label="Ligen"></div><div class="f" id="pokale" role="group" aria-label="Pokale"></div></div></header>
+<style>
+main{padding-block:8px 48px}
+h2{font-size:26px;font-weight:700;padding:26px 0 8px;border-bottom:2px solid var(--ink)}
+.r{border-bottom:1px solid var(--line)}.r summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:14px 0}
+.r summary::-webkit-details-marker{display:none}
+.r ul{list-style:none;margin:0 0 16px;padding:0;background:var(--deep);border-radius:12px;color:#fff}
+.r li{border-top:1px solid var(--line)}.r li:first-child{border:0}
+.r a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:8px 16px;color:#fff;text-decoration:none;font-weight:600}
+.r a small{font-size:14px;font-weight:400;color:#b9d8c5;text-align:right}
+.t{font-size:30px;font-weight:600;font-variant-numeric:tabular-nums}
+.t small{display:block;font:400 12px system-ui,sans-serif;color:var(--soft)}.live .t small{color:#1c1a00}
+.r b{display:block;font-size:18px;font-weight:600;line-height:1.25}
+.r span{color:var(--soft);font-size:15px}
+.r em{font-style:normal;font-weight:600;color:var(--card);display:block;margin-top:3px}
+.live{background:var(--card);color:#1c1a00;margin:16px -16px 0;padding:14px 16px}
+.live h2{border-color:#1c1a00;padding-top:0}
+.live .r{border-color:#c9a900}.live .r span,.live .r em{color:#1c1a00}.live .r:last-child{border:0}
+.leer{padding:28px 0;color:var(--soft)}
+footer{color:var(--soft);font-size:15px;padding-top:26px}
+</style>
+<main><div id="liste"></div>
+<footer>„Sendebeginn“ heißt: Der Anpfiff folgt kurz danach oder lief schon im Stream. „Laut Rechteverteilung“ heißt: Der Sender hat die Rechte, das genaue Programm steht noch nicht fest. Süper Lig und Regionalliga fehlen noch. Alle Angaben ohne Gewähr. Spielpläne der deutschen Ligen und der Premier League: <a href="https://www.openligadb.de" style="color:inherit">OpenLigaDB</a> (ODbL).</footer></main>
+<script>
+{
+let D=[],stand=null;
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const Z={timeZone:'Europe/Berlin'},uhr=d=>d.toLocaleTimeString('de-DE',{...Z,hour:'2-digit',minute:'2-digit'}),tag=d=>d.toLocaleDateString('de-DE',{...Z,weekday:'long',day:'numeric',month:'long'});
+const A=['RTL+','RTL','ARD','ZDF','Sky','DAZN','Sportdigital','Sat.1','MagentaSport'];
+const F=[['Bundesliga','🇩🇪'],['2. Bundesliga','🇩🇪'],['3. Liga','🇩🇪'],['Premier League','🏴󠁧󠁢󠁥󠁮󠁧󠁿'],['Serie A','🇮🇹'],['La Liga','🇪🇸'],['Süper Lig','🇹🇷'],['Saudi Pro League','🇸🇦'],['DFB-Pokal','🇩🇪',1],['FA Cup','🏴󠁧󠁢󠁥󠁮󠁧󠁿',1],['Englischer Ligapokal','🏴󠁧󠁢󠁥󠁮󠁧󠁿',1],['Coppa Italia','🇮🇹',1],['Copa del Rey','🇪🇸',1],['Türkischer Pokal','🇹🇷',1]],fl=l=>(F.find(f=>f[0]==l)||F.find(f=>l.startsWith('Türk')&&f[0]=='Süper Lig')||['',''])[1];
+let an=new Set();try{an=new Set(JSON.parse(localStorage.fsLigen||'[]').filter(l=>F.some(f=>f[0]==l)))}catch(e){}
+const FREI=['ARD','ZDF','RTL','Sat.1'];let frei=false;try{frei=localStorage.fsFrei=='1'}catch(e){}
+const passt=x=>(!frei||x.c.some(c=>FREI.includes(c)))&&(!an.size||an.has(x.l)||(x.l=='Türkischer Supercup'&&an.has('Türkischer Pokal')));
+const auf=new Set(),W={Sky:['https://www.sky.de','Abo, Sky oder WOW'],DAZN:['https://www.dazn.com/de-DE','Abo, Stream'],Sportdigital:['https://www.sportdigital.de','Abo, TV und Stream'],'RTL+':['https://www.rtlplus.com','Abo, Stream'],ZDF:['https://www.zdf.de','kostenlos'],RTL:['https://www.rtl.de','kostenlos'],ARD:['https://www.ardmediathek.de','kostenlos'],'Sat.1':['https://www.joyn.de','kostenlos'],MagentaSport:['https://www.magentasport.de','Abo, Stream']};
+const row=x=>{const k=+x.s+x.g,l=x.c,wo=n=>W[A.find(a=>n.startsWith(a))];return `<details class="r" data-k="${esc(k)}"${auf.has(k)?' open':''}><summary><div class="t">${uhr(x.s)}${x.ab?'<small>Sendebeginn</small>':''}</div><div><b>${esc(x.g)}</b><span>${fl(x.l)} ${x.l}</span><em>${esc(l.join(', '))}</em></div></summary><ul>${l.map(n=>`<li><a href="${wo(n)[0]}">${esc(n)}<small>${wo(n)[1]}${x.art=='q'?'<br>Rechte ja, Spielauswahl offen':x.art=='p'?'<br>laut Rechteverteilung':''}</small></a></li>`).join('')}</ul></details>`};
+function zeig(){
+ try{localStorage.fsLigen=JSON.stringify([...an]);localStorage.fsFrei=frei?'1':''}catch(e){}
+ const jetzt=Date.now(),da=l=>D.some(x=>(x.l==l||(l=='Türkischer Pokal'&&x.l=='Türkischer Supercup'))&&jetzt<+x.s+125*6e4);
+ for(const [l,,p] of F)if(p&&D.length&&!da(l))an.delete(l);
+ const kn=p=>F.map(([l,f,q],i)=>!!q==p&&(!q||da(l))?`<button id="l-${i+1}" data-l="${l}" aria-pressed="${an.has(l)}">${f} ${l}</button>`:'').join('');
+ const hin=(id,h)=>{const e=$(id),x=e.scrollLeft;e.innerHTML=h;e.scrollLeft=x};
+ hin('ligen',`<button id="l-0" data-l="" aria-pressed="${!an.size&&!frei}">Alle</button><button id="l-f" data-l="*" aria-pressed="${frei}">Kostenlos</button>`+kn(false));hin('pokale',kn(true));
+ const n=Date.now(),v=D.filter(x=>passt(x)&&n<+x.s+125*6e4),live=v.filter(x=>+x.s<=n),k=v.filter(x=>+x.s>n);
+ let h=live.length?`<section class="live"><h2>Läuft gerade</h2>${live.map(row).join('')}</section>`:'',t='';
+ for(const x of k){const d=tag(x.s);if(d!=t)h+=`<h2>${d==tag(new Date())?'Heute':d}</h2>`,t=d;h+=row(x)}
+ $('liste').innerHTML=h||'<p class="leer">Für diese Auswahl liegen gerade keine Spiele vor. Die Süper Lig läuft in Deutschland bei beIN Sports über Digiturk, die einzelnen Spiele fehlen hier noch.</p>';
+}
+$('ligen').onclick=$('pokale').onclick=e=>{const b=e.target.closest('button');if(!b)return;const l=b.dataset.l;if(!l){an.clear();frei=false}else if(l=='*')frei=!frei;else an.has(l)?an.delete(l):an.add(l);zeig();$(b.id)?.focus({preventScroll:true})};
+$('liste').addEventListener('toggle',e=>{const k=e.target.dataset.k;if(k)e.target.open?auf.add(k):auf.delete(k)},true);
+async function lade(){
+ try{const r=await fetch('spiele.json?'+Math.floor(Date.now()/3e5));if(!r.ok)throw 0;const j=await r.json();
+  D=j.spiele.map(x=>({...x,s:new Date(x.s)}));stand=new Date(j.stand);
+  const alt=Date.now()-stand>864e5;
+  $('stand').textContent=(alt?'Achtung, veraltet. ':'Spiel antippen für Details. ')+'Stand: '+stand.toLocaleString('de-DE',{...Z,day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' Uhr';zeig();
+ }catch(e){if(!D.length)$('stand').textContent='Die Spiele konnten nicht geladen werden. Bitte später noch einmal öffnen.'}
+}
+lade();setInterval(zeig,6e4);setInterval(lade,18e5);document.addEventListener('visibilitychange',()=>document.hidden||lade());
+}
+</script></body></html>
