@@ -1,22 +1,21 @@
 {
-"stand": "2026-12-23T18:41Z",
+"stand": "2026-12-23T18:43Z",
 "quellen": {
 "openliga": 103,
-"fest": 19,
-"dazn": "Fehler",
+"fest": 77,
 "programm": 26
 },
 "spiele": [
 {
-"s": "2026-12-23T18:00Z",
+"s": "2026-12-23T17:30Z",
 "l": "Türkischer Pokal",
 "g": "Galatasaray - Musspor",
 "c": [
 "Sportdigital"
 ],
 "art": "",
-"ab": true,
-"q": "programm"
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2026-12-24T15:55Z",
@@ -279,6 +278,28 @@
 "q": "openliga"
 },
 {
+"s": "2026-12-31T17:00Z",
+"l": "Saudi Pro League",
+"g": "Al-Ittihad - Al-Taawoun",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-01T16:30Z",
+"l": "Saudi Pro League",
+"g": "Al-Nassr - Al-Hilal",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-01T20:00Z",
 "l": "Premier League",
 "g": "Leeds United - Everton FC",
@@ -290,6 +311,17 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-02T11:30Z",
+"l": "Serie A",
+"g": "Cagliari - CFC Genua",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-02T12:30Z",
 "l": "Premier League",
 "g": "Brighton & Hove Albion - Manchester United FC",
@@ -299,6 +331,39 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-02T13:00Z",
+"l": "La Liga",
+"g": "Vallecano - Atletico Madrid",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T14:00Z",
+"l": "Serie A",
+"g": "FC Turin - Venedig",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T14:00Z",
+"l": "Serie A",
+"g": "Fiorentina - Lazio",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-02T15:00Z",
@@ -356,6 +421,50 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-02T15:15Z",
+"l": "La Liga",
+"g": "Levante - Valencia",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T16:30Z",
+"l": "Saudi Pro League",
+"g": "Al-Qadsiah - Al Khaleej",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T17:00Z",
+"l": "Serie A",
+"g": "AS Rom - Frosinone",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T17:30Z",
+"l": "La Liga",
+"g": "Real Sociedad - Osasuna",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-02T17:30Z",
 "l": "Premier League",
 "g": "AFC Bournemouth - Aston Villa",
@@ -365,6 +474,50 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-02T19:45Z",
+"l": "Serie A",
+"g": "Monza - Milan",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-02T20:00Z",
+"l": "La Liga",
+"g": "Espanyol - FC Barcelona",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T11:30Z",
+"l": "Serie A",
+"g": "Inter - Sassuolo",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T13:00Z",
+"l": "La Liga",
+"g": "Villarreal - FC Sevilla",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-03T14:00Z",
@@ -378,6 +531,39 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-03T14:00Z",
+"l": "Serie A",
+"g": "Como - Lecce",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T14:00Z",
+"l": "Serie A",
+"g": "Udinese - Atalanta",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T15:15Z",
+"l": "La Liga",
+"g": "Real Madrid - Getafe",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-03T16:30Z",
 "l": "Premier League",
 "g": "Manchester City - Tottenham Hotspur FC",
@@ -387,6 +573,116 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-03T17:00Z",
+"l": "Serie A",
+"g": "Parma - Neapel",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T17:30Z",
+"l": "La Liga",
+"g": "Malaga - Elche",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T17:30Z",
+"l": "La Liga",
+"g": "Santander - Bilbao",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T19:45Z",
+"l": "Serie A",
+"g": "Bologna - Juventus",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-03T20:00Z",
+"l": "La Liga",
+"g": "Celta Vigo - A Coruna",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-04T17:30Z",
+"l": "Türkischer Supercup",
+"g": "Galatasaray - Konyaspor",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-04T20:00Z",
+"l": "La Liga",
+"g": "Real Betis - Alaves",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-05T17:30Z",
+"l": "Serie A",
+"g": "CFC Genua - Monza",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-05T17:30Z",
+"l": "Serie A",
+"g": "Venedig - AS Rom",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-05T17:30Z",
+"l": "Türkischer Supercup",
+"g": "Trabzonspor - Fenerbahce",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-05T19:30Z",
@@ -433,6 +729,28 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-05T19:45Z",
+"l": "Serie A",
+"g": "Milan - Fiorentina",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-05T20:00Z",
+"l": "Copa del Rey",
+"g": "Majadahonda - Atletico Madrid",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-05T20:15Z",
 "l": "Premier League",
 "g": "Sunderland - FC Liverpool",
@@ -442,6 +760,72 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-06T11:30Z",
+"l": "Serie A",
+"g": "Juventus - FC Turin",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T14:00Z",
+"l": "Serie A",
+"g": "Frosinone - Bologna",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T14:00Z",
+"l": "Serie A",
+"g": "Lecce - Parma",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T15:30Z",
+"l": "Copa del Rey",
+"g": "Antequera - Real Sociedad",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T17:00Z",
+"l": "Serie A",
+"g": "Atalanta - Como",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T17:45Z",
+"l": "Copa del Rey",
+"g": "Bilbao - A Coruna",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-06T19:30Z",
@@ -477,6 +861,28 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-06T19:45Z",
+"l": "Serie A",
+"g": "Lazio - Inter",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-06T20:00Z",
+"l": "Copa del Rey",
+"g": "CE Europa - Real Madrid",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-06T20:15Z",
 "l": "Premier League",
 "g": "Leeds United - Manchester City",
@@ -488,6 +894,83 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-07T16:30Z",
+"l": "Saudi Pro League",
+"g": "Al-Fateh - Al-Nassr",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T17:30Z",
+"l": "Serie A",
+"g": "Sassuolo - Udinese",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T18:00Z",
+"l": "Copa del Rey",
+"g": "Castellon - Real Betis",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T19:00Z",
+"l": "Copa del Rey",
+"g": "Teneriffa - FC Sevilla",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T19:45Z",
+"l": "Serie A",
+"g": "Neapel - Cagliari",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T20:00Z",
+"l": "Copa del Rey",
+"g": "Gijon - FC Barcelona",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-07T20:00Z",
+"l": "Copa del Rey",
+"g": "Valencia - Alaves",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-07T20:00Z",
 "l": "Premier League",
 "g": "Manchester United FC - Newcastle United FC",
@@ -497,6 +980,17 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-08T17:00Z",
+"l": "Saudi Pro League",
+"g": "Al-Ahli - Al-Diriyah",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-08T19:30Z",
@@ -540,6 +1034,17 @@
 "DAZN"
 ],
 "art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T14:00Z",
+"l": "Serie A",
+"g": "Monza - Frosinone",
+"c": [
+"DAZN"
+],
+"art": "",
 "ab": false,
 "q": "fest"
 },
@@ -621,6 +1126,28 @@
 "q": "fest"
 },
 {
+"s": "2027-01-09T16:30Z",
+"l": "Saudi Pro League",
+"g": "Al-Qadsiah - Al-Shabab",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T17:00Z",
+"l": "Serie A",
+"g": "AS Rom - Milan",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-09T17:15Z",
 "l": "FA Cup",
 "g": "Nottingham Forest - FC Liverpool",
@@ -665,6 +1192,17 @@
 "q": "fest"
 },
 {
+"s": "2027-01-09T19:45Z",
+"l": "Serie A",
+"g": "Bologna - CFC Genua",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-09T20:00Z",
 "l": "FA Cup",
 "g": "Exeter City - Manchester City",
@@ -672,6 +1210,17 @@
 "DAZN"
 ],
 "art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T11:30Z",
+"l": "Serie A",
+"g": "Como - Lazio",
+"c": [
+"DAZN"
+],
+"art": "",
 "ab": false,
 "q": "fest"
 },
@@ -694,6 +1243,28 @@
 "DAZN"
 ],
 "art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T14:00Z",
+"l": "Serie A",
+"g": "Fiorentina - Lecce",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T14:00Z",
+"l": "Serie A",
+"g": "Parma - Venedig",
+"c": [
+"DAZN"
+],
+"art": "",
 "ab": false,
 "q": "fest"
 },
@@ -742,6 +1313,28 @@
 "q": "fest"
 },
 {
+"s": "2027-01-10T17:00Z",
+"l": "Serie A",
+"g": "FC Turin - Atalanta",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-11T17:30Z",
+"l": "Serie A",
+"g": "Cagliari - Sassuolo",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-11T19:30Z",
 "l": "FA Cup",
 "g": "Blackburn Rovers - Newcastle United",
@@ -749,6 +1342,17 @@
 "DAZN"
 ],
 "art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-11T19:45Z",
+"l": "Serie A",
+"g": "Udinese - Neapel",
+"c": [
+"DAZN"
+],
+"art": "",
 "ab": false,
 "q": "fest"
 },
@@ -797,6 +1401,17 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-12T20:00Z",
+"l": "Coppa Italia",
+"g": "AS Rom - Hellas Verona",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
+},
+{
 "s": "2027-01-13T17:30Z",
 "l": "Bundesliga",
 "g": "SV 07 Elversberg - Eintracht Frankfurt",
@@ -839,6 +1454,17 @@
 "art": "p",
 "ab": false,
 "q": "openliga"
+},
+{
+"s": "2027-01-13T20:00Z",
+"l": "Coppa Italia",
+"g": "Milan - Monza",
+"c": [
+"DAZN"
+],
+"art": "",
+"ab": false,
+"q": "fest"
 },
 {
 "s": "2027-01-14T19:30Z",
