@@ -1,0 +1,1357 @@
+{
+"stand": "2026-12-23T18:41Z",
+"quellen": {
+"openliga": 103,
+"fest": 19,
+"dazn": "Fehler",
+"programm": 26
+},
+"spiele": [
+{
+"s": "2026-12-23T18:00Z",
+"l": "Türkischer Pokal",
+"g": "Galatasaray - Musspor",
+"c": [
+"Sportdigital"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
+"s": "2026-12-24T15:55Z",
+"l": "Türkischer Pokal",
+"g": "Trabzonspor - Sebatspor",
+"c": [
+"Sportdigital"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
+"s": "2026-12-24T18:00Z",
+"l": "Türkischer Pokal",
+"g": "Besiktas - Eskisehirspor",
+"c": [
+"Sportdigital"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
+"s": "2026-12-26T12:30Z",
+"l": "Premier League",
+"g": "Aston Villa - Leeds United",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T14:30Z",
+"l": "Premier League",
+"g": "Samstags-Konferenz",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
+"s": "2026-12-26T15:00Z",
+"l": "Premier League",
+"g": "Everton FC - Sunderland",
+"c": [
+"Sky Sport 2"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T15:00Z",
+"l": "Premier League",
+"g": "Fulham FC - Brighton & Hove Albion",
+"c": [
+"Sky Sport Mix"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T15:00Z",
+"l": "Premier League",
+"g": "Ipswich Town - Brentford F.C.",
+"c": [
+"Sky Sport 3"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T15:00Z",
+"l": "Premier League",
+"g": "Tottenham Hotspur FC - AFC Bournemouth",
+"c": [
+"Sky Sport 1"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T17:30Z",
+"l": "Premier League",
+"g": "Hull City - FC Liverpool",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-26T20:00Z",
+"l": "Premier League",
+"g": "Newcastle United FC - Manchester City",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-27T14:00Z",
+"l": "Premier League",
+"g": "Coventry City - Chelsea FC",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-27T16:30Z",
+"l": "Premier League",
+"g": "Manchester United FC - Nottingham Forest",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-27T19:00Z",
+"l": "Premier League",
+"g": "Crystal Palace FC - FC Arsenal",
+"c": [
+"Sky Sport Premier League"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-29T19:30Z",
+"l": "Premier League",
+"g": "Hull City - Leeds United",
+"c": [
+"Sky Sport 1"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-29T19:30Z",
+"l": "Premier League",
+"g": "Tottenham Hotspur FC - Brighton & Hove Albion",
+"c": [
+"Sky Sport Mix"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-29T20:15Z",
+"l": "Premier League",
+"g": "Everton FC - Manchester City",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T19:30Z",
+"l": "Premier League",
+"g": "Coventry City - Brentford F.C.",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T19:30Z",
+"l": "Premier League",
+"g": "Crystal Palace FC - AFC Bournemouth",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T19:30Z",
+"l": "Premier League",
+"g": "Fulham FC - FC Arsenal",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T19:30Z",
+"l": "Premier League",
+"g": "Manchester United FC - Sunderland",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T19:30Z",
+"l": "Premier League",
+"g": "Newcastle United FC - Nottingham Forest",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T20:15Z",
+"l": "Premier League",
+"g": "Aston Villa - FC Liverpool",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2026-12-30T20:15Z",
+"l": "Premier League",
+"g": "Ipswich Town - Chelsea FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-01T20:00Z",
+"l": "Premier League",
+"g": "Leeds United - Everton FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T12:30Z",
+"l": "Premier League",
+"g": "Brighton & Hove Albion - Manchester United FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T15:00Z",
+"l": "Premier League",
+"g": "Brentford F.C. - Crystal Palace FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T15:00Z",
+"l": "Premier League",
+"g": "FC Arsenal - Ipswich Town",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T15:00Z",
+"l": "Premier League",
+"g": "FC Liverpool - Coventry City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T15:00Z",
+"l": "Premier League",
+"g": "Nottingham Forest - Fulham FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T15:00Z",
+"l": "Premier League",
+"g": "Sunderland - Hull City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-02T17:30Z",
+"l": "Premier League",
+"g": "AFC Bournemouth - Aston Villa",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-03T14:00Z",
+"l": "Premier League",
+"g": "Chelsea FC - Newcastle United FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-03T16:30Z",
+"l": "Premier League",
+"g": "Manchester City - Tottenham Hotspur FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-05T19:30Z",
+"l": "Premier League",
+"g": "Brighton & Hove Albion - AFC Bournemouth",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-05T19:30Z",
+"l": "Premier League",
+"g": "Everton FC - Aston Villa",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-05T19:30Z",
+"l": "Premier League",
+"g": "FC Arsenal - Brentford F.C.",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-05T19:30Z",
+"l": "Premier League",
+"g": "Nottingham Forest - Hull City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-05T20:15Z",
+"l": "Premier League",
+"g": "Sunderland - FC Liverpool",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-06T19:30Z",
+"l": "Premier League",
+"g": "Crystal Palace FC - Chelsea FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-06T19:30Z",
+"l": "Premier League",
+"g": "Fulham FC - Tottenham Hotspur FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-06T19:30Z",
+"l": "Premier League",
+"g": "Ipswich Town - Coventry City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-06T20:15Z",
+"l": "Premier League",
+"g": "Leeds United - Manchester City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-07T20:00Z",
+"l": "Premier League",
+"g": "Manchester United FC - Newcastle United FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-08T19:30Z",
+"l": "Bundesliga",
+"g": "Borussia Dortmund - 1. FSV Mainz 05",
+"c": [
+"Sky",
+"Sat.1"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-08T19:30Z",
+"l": "FA Cup",
+"g": "Wolverhampton Wanderers - FC Everton",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-08T19:45Z",
+"l": "FA Cup",
+"g": "Bradford City - FC Arsenal",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T12:15Z",
+"l": "FA Cup",
+"g": "Sunderland AFC - Middlesbrough FC",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T14:30Z",
+"l": "Bundesliga",
+"g": "1. FC Köln - SC Freiburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T14:30Z",
+"l": "Bundesliga",
+"g": "Eintracht Frankfurt - FC Schalke 04",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T14:30Z",
+"l": "Bundesliga",
+"g": "SC Paderborn 07 - RB Leipzig",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T14:30Z",
+"l": "Bundesliga",
+"g": "TSG Hoffenheim - SV 07 Elversberg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T14:30Z",
+"l": "Bundesliga",
+"g": "VfB Stuttgart - FC Augsburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T15:00Z",
+"l": "FA Cup",
+"g": "FC Fulham - Brighton & Hove Albion",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T15:00Z",
+"l": "FA Cup",
+"g": "Ipswich Town - AFC Bournemouth",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T17:15Z",
+"l": "FA Cup",
+"g": "Nottingham Forest - FC Liverpool",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T17:30Z",
+"l": "Bundesliga",
+"g": "Borussia Mönchengladbach - FC Bayern München",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-09T17:45Z",
+"l": "FA Cup",
+"g": "Aston Villa - Bristol City",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T17:45Z",
+"l": "FA Cup",
+"g": "Leeds United - Crystal Palace",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-09T20:00Z",
+"l": "FA Cup",
+"g": "Exeter City - Manchester City",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T12:00Z",
+"l": "FA Cup",
+"g": "Coventry City - AFC Barrow",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T13:30Z",
+"l": "FA Cup",
+"g": "Mansfield Town - Tottenham Hotspur",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T14:30Z",
+"l": "Bundesliga",
+"g": "SV Werder Bremen - 1. FC Union Berlin",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-10T14:30Z",
+"l": "FA Cup",
+"g": "FC Brentford - Hull City",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-10T16:30Z",
+"l": "Bundesliga",
+"g": "Hamburger SV - Bayer 04 Leverkusen",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-10T16:30Z",
+"l": "FA Cup",
+"g": "FC Chelsea - Manchester United",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-11T19:30Z",
+"l": "FA Cup",
+"g": "Blackburn Rovers - Newcastle United",
+"c": [
+"DAZN"
+],
+"art": "q",
+"ab": false,
+"q": "fest"
+},
+{
+"s": "2027-01-12T17:30Z",
+"l": "Bundesliga",
+"g": "RB Leipzig - VfB Stuttgart",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-12T19:30Z",
+"l": "Bundesliga",
+"g": "1. FC Köln - Borussia Dortmund",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-12T19:30Z",
+"l": "Bundesliga",
+"g": "1. FSV Mainz 05 - TSG Hoffenheim",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-12T19:30Z",
+"l": "Bundesliga",
+"g": "FC Augsburg - Borussia Mönchengladbach",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-13T17:30Z",
+"l": "Bundesliga",
+"g": "SV 07 Elversberg - Eintracht Frankfurt",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-13T19:30Z",
+"l": "Bundesliga",
+"g": "1. FC Union Berlin - SC Paderborn 07",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-13T19:30Z",
+"l": "Bundesliga",
+"g": "FC Bayern München - Bayer 04 Leverkusen",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-13T19:30Z",
+"l": "Bundesliga",
+"g": "SC Freiburg - Hamburger SV",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-14T19:30Z",
+"l": "Bundesliga",
+"g": "FC Schalke 04 - SV Werder Bremen",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-15T17:30Z",
+"l": "2. Bundesliga",
+"g": "DSC Arminia Bielefeld - Hannover 96",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-15T17:30Z",
+"l": "2. Bundesliga",
+"g": "SpVgg Greuther Fürth - Karlsruher SC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-15T18:00Z",
+"l": "3. Liga",
+"g": "Alemannia Aachen - TSG 1899 Hoffenheim II",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-15T19:30Z",
+"l": "Bundesliga",
+"g": "VfB Stuttgart - 1. FSV Mainz 05",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T12:00Z",
+"l": "2. Bundesliga",
+"g": "1. FC Magdeburg - 1. FC Heidenheim 1846",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T12:00Z",
+"l": "2. Bundesliga",
+"g": "Eintracht Braunschweig - FC St. Pauli",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T12:00Z",
+"l": "2. Bundesliga",
+"g": "Holstein Kiel - VfL Bochum",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T12:30Z",
+"l": "Premier League",
+"g": "Coventry City - Everton FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T13:00Z",
+"l": "3. Liga",
+"g": "1. FC Saarbrücken - SC Verl",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T13:00Z",
+"l": "3. Liga",
+"g": "FC Ingolstadt 04 - Hansa Rostock",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T13:00Z",
+"l": "3. Liga",
+"g": "Preußen Münster - Würzburger Kickers",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T13:00Z",
+"l": "3. Liga",
+"g": "Rot-Weiss Essen - VfB Stuttgart II",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T13:00Z",
+"l": "3. Liga",
+"g": "SV Waldhof Mannheim - SV Meppen",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T14:30Z",
+"l": "Bundesliga",
+"g": "Borussia Dortmund - SC Freiburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T14:30Z",
+"l": "Bundesliga",
+"g": "Borussia Mönchengladbach - 1. FC Union Berlin",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T14:30Z",
+"l": "Bundesliga",
+"g": "Hamburger SV - FC Augsburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T14:30Z",
+"l": "Bundesliga",
+"g": "SC Paderborn 07 - 1. FC Köln",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T14:30Z",
+"l": "Bundesliga",
+"g": "TSG Hoffenheim - RB Leipzig",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:00Z",
+"l": "Premier League",
+"g": "Chelsea FC - Sunderland",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:00Z",
+"l": "Premier League",
+"g": "FC Liverpool - Crystal Palace FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:00Z",
+"l": "Premier League",
+"g": "Hull City - FC Arsenal",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:00Z",
+"l": "Premier League",
+"g": "Manchester City - Nottingham Forest",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:00Z",
+"l": "Premier League",
+"g": "Newcastle United FC - Fulham FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T15:30Z",
+"l": "3. Liga",
+"g": "Fortuna Köln - MSV Duisburg",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T17:30Z",
+"l": "Bundesliga",
+"g": "Eintracht Frankfurt - FC Bayern München",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T17:30Z",
+"l": "Premier League",
+"g": "Aston Villa - Manchester United FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-16T19:30Z",
+"l": "2. Bundesliga",
+"g": "Hertha BSC - 1. FC Nürnberg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T12:30Z",
+"l": "2. Bundesliga",
+"g": "1. FC Kaiserslautern - Energie Cottbus",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T12:30Z",
+"l": "2. Bundesliga",
+"g": "Dynamo Dresden - VfL Wolfsburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T12:30Z",
+"l": "2. Bundesliga",
+"g": "VfL Osnabrück - SV Darmstadt 98",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T12:30Z",
+"l": "3. Liga",
+"g": "SG Sonnenhof Großaspach - Jahn Regensburg",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T14:00Z",
+"l": "Premier League",
+"g": "AFC Bournemouth - Ipswich Town",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T14:30Z",
+"l": "Bundesliga",
+"g": "SV Werder Bremen - SV 07 Elversberg",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T15:30Z",
+"l": "3. Liga",
+"g": "TSV Havelse - Fortuna Düsseldorf",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T16:30Z",
+"l": "Bundesliga",
+"g": "Bayer 04 Leverkusen - FC Schalke 04",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T16:30Z",
+"l": "Premier League",
+"g": "Tottenham Hotspur FC - Leeds United",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-17T18:30Z",
+"l": "3. Liga",
+"g": "SV Wehen Wiesbaden - Viktoria Köln",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-18T20:00Z",
+"l": "Premier League",
+"g": "Brentford F.C. - Brighton & Hove Albion",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-22T17:30Z",
+"l": "2. Bundesliga",
+"g": "Dynamo Dresden - 1. FC Nürnberg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-22T17:30Z",
+"l": "2. Bundesliga",
+"g": "Eintracht Braunschweig - 1. FC Magdeburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-22T18:00Z",
+"l": "3. Liga",
+"g": "Rot-Weiss Essen - 1. FC Saarbrücken",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-02-02T19:45Z",
+"l": "DFB-Pokal",
+"g": "Eintracht Frankfurt - SC Freiburg",
+"c": [
+"Sky",
+"RTL+",
+"ARD"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-02-03T19:45Z",
+"l": "DFB-Pokal",
+"g": "FC Augsburg - FC Bayern München",
+"c": [
+"Sky",
+"RTL+",
+"RTL"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-02-09T19:45Z",
+"l": "DFB-Pokal",
+"g": "Holstein Kiel - VfB Stuttgart",
+"c": [
+"Sky",
+"RTL+",
+"ARD"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-02-10T19:45Z",
+"l": "DFB-Pokal",
+"g": "SV Darmstadt 98 - RB Leipzig",
+"c": [
+"Sky",
+"RTL+"
+],
+"art": "",
+"ab": false,
+"q": "openliga"
+}
+]
+}
