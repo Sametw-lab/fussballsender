@@ -1,5 +1,6 @@
 """Fußballsender: sammelt kommende Live-Spiele und schreibt web/spiele.json.
-Quellen: MagentaTV-Programm (guide.xml, geholt mit iptv-org/epg), DAZN-Spielplan, OpenLigaDB, fest.json (Handpflege).
+Quellen: MagentaTV-Programm (guide.xml, geholt mit iptv-org/epg), OpenLigaDB, fest.json (Handpflege).
+DAZN lehnt automatische Abfragen aus Rechenzentren ab (403), deshalb stehen DAZN-Spiele in fest.json.
 Fällt eine Quelle aus, bleiben ihre zuletzt bekannten Spiele stehen."""
 import datetime as D, json, pathlib, re, sys, unicodedata, urllib.request, xml.etree.ElementTree as T
 from zoneinfo import ZoneInfo
@@ -9,9 +10,6 @@ ZIEL, GUIDE = W / 'web/spiele.json', W / 'guide.xml'
 UTC, BER = D.timezone.utc, ZoneInfo('Europe/Berlin')
 now = D.datetime.now(UTC)
 TAGE = 30
-DAZN = {'Bundesliga': 'Bundesliga', 'Serie A': 'Serie A', 'LALIGA': 'La Liga', 'LaLiga': 'La Liga', 'Saudi Pro League': 'Saudi Pro League',
-        'Copa Del Rey': 'Copa del Rey', 'Coppa Italia Frecciarossa': 'Coppa Italia', 'FA Cup': 'FA Cup', 'Emirates FA Cup': 'FA Cup',
-        'Türkiye Kupası': 'Türkischer Pokal', 'TFF Süper Kupa': 'Türkischer Supercup'}
 SKY = {'PL': 'Premier League', 'BL': 'Bundesliga', 'Bundesliga': 'Bundesliga', '2. BL': '2. Bundesliga', '2. Bundesliga': '2. Bundesliga',
        '3. Liga': '3. Liga', 'DFB-Pokal': 'DFB-Pokal', 'EFL Cup': 'Englischer Ligapokal', 'Carabao Cup': 'Englischer Ligapokal'}
 SPORTDIGITAL = {'Türkiye Kupasi': 'Türkischer Pokal', 'Saudi Pro League': 'Saudi Pro League'}
@@ -86,20 +84,6 @@ def openliga():
     return n
 
 
-def dazn():
-    n = 0
-    for i in range(TAGE):
-        d = (now.astimezone(BER).date() + D.timedelta(i)).isoformat()
-        u = f'https://epg.discovery.indazn.com/eu/v5/Epg?date={d}&country=de&languageCode=de&openBrowse=true&timeZoneOffset=60'
-        for t in hol(u).get('Tiles', []):
-            liga = DAZN.get((t.get('Competition') or {}).get('Title'))
-            titel = t.get('Title') or ''
-            if liga and t.get('Type') in ('Live', 'UpComing') and ' - ' in titel and 'Kommentar' not in titel:
-                add(zeit(t['Start']), liga, titel.split(' | ')[0], ['DAZN'], 'dazn')
-                n += 1
-    return n
-
-
 def programm():
     r = T.parse(GUIDE).getroot()
     namen = {c.get('id'): c.findtext('display-name') for c in r.findall('channel')}
@@ -129,7 +113,7 @@ def fest():
 
 alt = json.loads(ZIEL.read_text()) if ZIEL.exists() else {'spiele': []}
 status, kaputt = {}, set()
-for f in (openliga, fest, dazn, programm):
+for f in (openliga, fest, programm):
     try:
         status[f.__name__] = f()
     except Exception as e:
@@ -137,10 +121,10 @@ for f in (openliga, fest, dazn, programm):
         kaputt.add(f.__name__)
         print(f'::warning::{f.__name__}: {type(e).__name__}: {e}')
 for x in alt['spiele']:
-    if x['q'] in kaputt:
+    if x['q'] in kaputt and x['q'] != 'fest':
         add(zeit(x['s']), x['l'], x['g'], x['c'], x['q'], x['art'], x['ab'])
 print(status)
-if len(kaputt) >= 3:
+if len(kaputt) >= 2:
     sys.exit('Zu viele Quellen ausgefallen, alte Liste bleibt stehen')
 L = [{'s': x['_s'].strftime('%Y-%m-%dT%H:%MZ'), **{k: x[k] for k in ('l', 'g', 'c', 'art', 'ab', 'q')}} for x in sorted(spiele, key=lambda x: (x['_s'], x['l'], x['g']))]
 ZIEL.write_text(json.dumps({'stand': now.strftime('%Y-%m-%dT%H:%MZ'), 'quellen': status, 'spiele': L}, ensure_ascii=False, indent=0))
