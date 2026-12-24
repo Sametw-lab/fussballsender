@@ -1,22 +1,11 @@
 {
-"stand": "2026-12-23T18:43Z",
+"stand": "2026-12-24T00:32Z",
 "quellen": {
-"openliga": 103,
+"openliga": 104,
 "fest": 77,
-"programm": 26
+"programm": 32
 },
 "spiele": [
-{
-"s": "2026-12-23T17:30Z",
-"l": "Türkischer Pokal",
-"g": "Galatasaray - Musspor",
-"c": [
-"Sportdigital"
-],
-"art": "",
-"ab": false,
-"q": "fest"
-},
 {
 "s": "2026-12-24T15:55Z",
 "l": "Türkischer Pokal",
@@ -201,13 +190,25 @@
 "q": "openliga"
 },
 {
+"s": "2026-12-30T19:00Z",
+"l": "Premier League",
+"g": "Mittwochs-Konferenz",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2026-12-30T19:30Z",
 "l": "Premier League",
 "g": "Coventry City - Brentford F.C.",
 "c": [
-"Sky"
+"Sky Sport 5"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -216,9 +217,9 @@
 "l": "Premier League",
 "g": "Crystal Palace FC - AFC Bournemouth",
 "c": [
-"Sky"
+"Sky Sport 4"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -227,9 +228,9 @@
 "l": "Premier League",
 "g": "Fulham FC - FC Arsenal",
 "c": [
-"Sky"
+"Sky Sport 1"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -238,9 +239,9 @@
 "l": "Premier League",
 "g": "Manchester United FC - Sunderland",
 "c": [
-"Sky"
+"Sky Sport 2"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -249,9 +250,9 @@
 "l": "Premier League",
 "g": "Newcastle United FC - Nottingham Forest",
 "c": [
-"Sky"
+"Sky Sport 3"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -260,9 +261,9 @@
 "l": "Premier League",
 "g": "Aston Villa - FC Liverpool",
 "c": [
-"Sky"
+"Sky Sport 6"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -271,9 +272,9 @@
 "l": "Premier League",
 "g": "Ipswich Town - Chelsea FC",
 "c": [
-"Sky"
+"Sky Sport 7"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -1923,6 +1924,17 @@
 "g": "Rot-Weiss Essen - 1. FC Saarbrücken",
 "c": [
 "MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-22T19:30Z",
+"l": "Bundesliga",
+"g": "SV Werder Bremen - SC Freiburg",
+"c": [
+"Sky"
 ],
 "art": "p",
 "ab": false,
