@@ -1,22 +1,11 @@
 {
-"stand": "2026-12-24T11:45Z",
+"stand": "2026-12-24T18:59Z",
 "quellen": {
-"openliga": 104,
+"openliga": 121,
 "fest": 77,
 "programm": 32
 },
 "spiele": [
-{
-"s": "2026-12-24T15:55Z",
-"l": "Türkischer Pokal",
-"g": "Trabzonspor - Sebatspor",
-"c": [
-"Sportdigital"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
 {
 "s": "2026-12-24T18:00Z",
 "l": "Türkischer Pokal",
@@ -1933,6 +1922,193 @@
 "s": "2027-01-22T19:30Z",
 "l": "Bundesliga",
 "g": "SV Werder Bremen - SC Freiburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T12:00Z",
+"l": "2. Bundesliga",
+"g": "Hannover 96 - Energie Cottbus",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T12:00Z",
+"l": "2. Bundesliga",
+"g": "Hertha BSC - VfL Bochum",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T12:00Z",
+"l": "2. Bundesliga",
+"g": "VfL Osnabrück - 1. FC Heidenheim 1846",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T13:00Z",
+"l": "3. Liga",
+"g": "Fortuna Düsseldorf - SV Waldhof Mannheim",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T13:00Z",
+"l": "3. Liga",
+"g": "Fortuna Köln - SG Sonnenhof Großaspach",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T13:00Z",
+"l": "3. Liga",
+"g": "Jahn Regensburg - Viktoria Köln",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T13:00Z",
+"l": "3. Liga",
+"g": "SC Verl - Alemannia Aachen",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T13:00Z",
+"l": "3. Liga",
+"g": "VfB Stuttgart II - TSV Havelse",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T14:30Z",
+"l": "Bundesliga",
+"g": "Borussia Mönchengladbach - RB Leipzig",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T14:30Z",
+"l": "Bundesliga",
+"g": "FC Schalke 04 - FC Augsburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T14:30Z",
+"l": "Bundesliga",
+"g": "SC Paderborn 07 - 1. FSV Mainz 05",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T14:30Z",
+"l": "Bundesliga",
+"g": "VfB Stuttgart - FC Bayern München",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T15:00Z",
+"l": "Premier League",
+"g": "Fulham FC - Aston Villa",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T15:00Z",
+"l": "Premier League",
+"g": "Ipswich Town - Hull City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T15:30Z",
+"l": "3. Liga",
+"g": "Hansa Rostock - TSG 1899 Hoffenheim II",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T17:30Z",
+"l": "Bundesliga",
+"g": "Hamburger SV - Borussia Dortmund",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T17:30Z",
+"l": "Premier League",
+"g": "FC Arsenal - Newcastle United FC",
 "c": [
 "Sky"
 ],
