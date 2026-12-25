@@ -1,7 +1,7 @@
 {
-"stand": "2026-12-25T11:40Z",
+"stand": "2026-12-25T18:52Z",
 "quellen": {
-"openliga": 123,
+"openliga": 137,
 "fest": 77,
 "programm": 30
 },
@@ -2122,6 +2122,160 @@
 "g": "Brighton & Hove Albion - Manchester City",
 "c": [
 "Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T12:30Z",
+"l": "2. Bundesliga",
+"g": "DSC Arminia Bielefeld - Karlsruher SC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T12:30Z",
+"l": "2. Bundesliga",
+"g": "Holstein Kiel - SV Darmstadt 98",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T12:30Z",
+"l": "2. Bundesliga",
+"g": "SpVgg Greuther Fürth - FC St. Pauli",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T12:30Z",
+"l": "3. Liga",
+"g": "Preußen Münster - SV Wehen Wiesbaden",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T14:00Z",
+"l": "Premier League",
+"g": "Crystal Palace FC - Tottenham Hotspur FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T14:00Z",
+"l": "Premier League",
+"g": "Everton FC - Brentford F.C.",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T14:00Z",
+"l": "Premier League",
+"g": "Nottingham Forest - AFC Bournemouth",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T14:00Z",
+"l": "Premier League",
+"g": "Sunderland - Coventry City",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T14:30Z",
+"l": "Bundesliga",
+"g": "Eintracht Frankfurt - 1. FC Union Berlin",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T15:30Z",
+"l": "3. Liga",
+"g": "SV Meppen - MSV Duisburg",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T16:30Z",
+"l": "Bundesliga",
+"g": "Bayer 04 Leverkusen - SV 07 Elversberg",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T16:30Z",
+"l": "Premier League",
+"g": "Manchester United FC - FC Liverpool",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T18:30Z",
+"l": "3. Liga",
+"g": "Würzburger Kickers - FC Ingolstadt 04",
+"c": [
+"MagentaSport"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-24T18:30Z",
+"l": "Bundesliga",
+"g": "TSG Hoffenheim - 1. FC Köln",
+"c": [
+"DAZN"
 ],
 "art": "p",
 "ab": false,
