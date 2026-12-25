@@ -1,22 +1,11 @@
 {
-"stand": "2026-12-24T18:59Z",
+"stand": "2026-12-25T00:25Z",
 "quellen": {
-"openliga": 121,
+"openliga": 123,
 "fest": 77,
-"programm": 32
+"programm": 30
 },
 "spiele": [
-{
-"s": "2026-12-24T18:00Z",
-"l": "Türkischer Pokal",
-"g": "Besiktas - Eskisehirspor",
-"c": [
-"Sportdigital"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
 {
 "s": "2026-12-26T12:30Z",
 "l": "Premier League",
@@ -2109,6 +2098,28 @@
 "s": "2027-01-23T17:30Z",
 "l": "Premier League",
 "g": "FC Arsenal - Newcastle United FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T19:30Z",
+"l": "2. Bundesliga",
+"g": "1. FC Kaiserslautern - VfL Wolfsburg",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-23T20:00Z",
+"l": "Premier League",
+"g": "Brighton & Hove Albion - Manchester City",
 "c": [
 "Sky"
 ],
