@@ -1,9 +1,9 @@
 {
-"stand": "2026-12-25T18:52Z",
+"stand": "2026-12-26T00:19Z",
 "quellen": {
 "openliga": 137,
 "fest": 77,
-"programm": 30
+"programm": 34
 },
 "spiele": [
 {
@@ -268,11 +268,23 @@
 "q": "fest"
 },
 {
+"s": "2027-01-01T13:55Z",
+"l": "Saudi Pro League",
+"g": "Neom SC - Al-Ahli",
+"c": [
+"Sportdigital"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-01T16:30Z",
 "l": "Saudi Pro League",
 "g": "Al-Nassr - Al-Hilal",
 "c": [
-"DAZN"
+"DAZN",
+"Sportdigital"
 ],
 "art": "",
 "ab": false,
@@ -283,9 +295,10 @@
 "l": "Premier League",
 "g": "Leeds United - Everton FC",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
