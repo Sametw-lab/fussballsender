@@ -1,79 +1,11 @@
 {
-"stand": "2026-12-26T15:00Z",
+"stand": "2026-12-26T20:14Z",
 "quellen": {
-"openliga": 137,
+"openliga": 133,
 "fest": 77,
 "programm": 34
 },
 "spiele": [
-{
-"s": "2026-12-26T12:30Z",
-"l": "Premier League",
-"g": "Aston Villa - Leeds United",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-26T14:30Z",
-"l": "Premier League",
-"g": "Samstags-Konferenz",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
-{
-"s": "2026-12-26T15:00Z",
-"l": "Premier League",
-"g": "Everton FC - Sunderland",
-"c": [
-"Sky Sport 2"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-26T15:00Z",
-"l": "Premier League",
-"g": "Fulham FC - Brighton & Hove Albion",
-"c": [
-"Sky Sport Mix"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-26T15:00Z",
-"l": "Premier League",
-"g": "Ipswich Town - Brentford F.C.",
-"c": [
-"Sky Sport 3"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-26T15:00Z",
-"l": "Premier League",
-"g": "Tottenham Hotspur FC - AFC Bournemouth",
-"c": [
-"Sky Sport 1"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-26T17:30Z",
 "l": "Premier League",
@@ -2289,6 +2221,17 @@
 "g": "TSG Hoffenheim - 1. FC Köln",
 "c": [
 "DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-25T20:00Z",
+"l": "Premier League",
+"g": "Leeds United - Chelsea FC",
+"c": [
+"Sky"
 ],
 "art": "p",
 "ab": false,
