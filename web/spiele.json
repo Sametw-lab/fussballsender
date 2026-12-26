@@ -1,35 +1,11 @@
 {
-"stand": "2026-12-26T20:14Z",
+"stand": "2026-12-26T23:49Z",
 "quellen": {
-"openliga": 133,
+"openliga": 131,
 "fest": 77,
 "programm": 34
 },
 "spiele": [
-{
-"s": "2026-12-26T17:30Z",
-"l": "Premier League",
-"g": "Hull City - FC Liverpool",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-26T20:00Z",
-"l": "Premier League",
-"g": "Newcastle United FC - Manchester City",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-27T14:00Z",
 "l": "Premier League",
