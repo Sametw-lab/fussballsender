@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-26T23:49Z",
+"stand": "2026-12-27T06:05Z",
 "quellen": {
 "openliga": 131,
 "fest": 77,
@@ -226,9 +226,10 @@
 "l": "Premier League",
 "g": "Brighton & Hove Albion - Manchester United FC",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -266,13 +267,25 @@
 "q": "fest"
 },
 {
+"s": "2027-01-02T14:50Z",
+"l": "Premier League",
+"g": "Samstags-Konferenz",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-02T15:00Z",
 "l": "Premier League",
 "g": "Brentford F.C. - Crystal Palace FC",
 "c": [
-"Sky"
+"Sky Sport 3"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -281,9 +294,9 @@
 "l": "Premier League",
 "g": "FC Arsenal - Ipswich Town",
 "c": [
-"Sky"
+"Sky Sport 1"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -292,9 +305,9 @@
 "l": "Premier League",
 "g": "FC Liverpool - Coventry City",
 "c": [
-"Sky"
+"Sky Sport Mix"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -303,9 +316,9 @@
 "l": "Premier League",
 "g": "Nottingham Forest - Fulham FC",
 "c": [
-"Sky"
+"Sky Sport 2"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -314,9 +327,9 @@
 "l": "Premier League",
 "g": "Sunderland - Hull City",
 "c": [
-"Sky"
+"Sky Sport 4"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -336,7 +349,8 @@
 "l": "Saudi Pro League",
 "g": "Al-Qadsiah - Al Khaleej",
 "c": [
-"DAZN"
+"DAZN",
+"Sportdigital"
 ],
 "art": "",
 "ab": false,
@@ -369,9 +383,10 @@
 "l": "Premier League",
 "g": "AFC Bournemouth - Aston Villa",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
