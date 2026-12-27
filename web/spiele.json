@@ -1,35 +1,11 @@
 {
-"stand": "2026-12-27T15:28Z",
+"stand": "2026-12-27T20:49Z",
 "quellen": {
-"openliga": 131,
+"openliga": 129,
 "fest": 77,
 "programm": 34
 },
 "spiele": [
-{
-"s": "2026-12-27T14:00Z",
-"l": "Premier League",
-"g": "Coventry City - Chelsea FC",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-27T16:30Z",
-"l": "Premier League",
-"g": "Manchester United FC - Nottingham Forest",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-27T19:00Z",
 "l": "Premier League",
