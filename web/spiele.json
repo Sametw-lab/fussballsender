@@ -1,22 +1,11 @@
 {
-"stand": "2026-12-27T20:49Z",
+"stand": "2026-12-28T07:01Z",
 "quellen": {
-"openliga": 129,
+"openliga": 128,
 "fest": 77,
-"programm": 34
+"programm": 33
 },
 "spiele": [
-{
-"s": "2026-12-27T19:00Z",
-"l": "Premier League",
-"g": "Crystal Palace FC - FC Arsenal",
-"c": [
-"Sky Sport Premier League"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-29T19:30Z",
 "l": "Premier League",
@@ -415,9 +404,10 @@
 "l": "Premier League",
 "g": "Chelsea FC - Newcastle United FC",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -459,9 +449,10 @@
 "l": "Premier League",
 "g": "Manchester City - Tottenham Hotspur FC",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
