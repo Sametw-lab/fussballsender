@@ -1,45 +1,11 @@
 {
-"stand": "2026-12-29T22:17Z",
+"stand": "2026-12-30T06:53Z",
 "quellen": {
-"openliga": 128,
+"openliga": 125,
 "fest": 77,
-"programm": 33
+"programm": 37
 },
 "spiele": [
-{
-"s": "2026-12-29T19:30Z",
-"l": "Premier League",
-"g": "Hull City - Leeds United",
-"c": [
-"Sky Sport 1"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-29T19:30Z",
-"l": "Premier League",
-"g": "Tottenham Hotspur FC - Brighton & Hove Albion",
-"c": [
-"Sky Sport Mix"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-29T20:15Z",
-"l": "Premier League",
-"g": "Everton FC - Manchester City",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-30T19:00Z",
 "l": "Premier League",
@@ -47,6 +13,17 @@
 "c": [
 "Sky Sport Premier League",
 "Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
+"s": "2026-12-30T19:00Z",
+"l": "Premier League",
+"g": "Vorbericht: Mittwochs-Konferenz",
+"c": [
+"Sky Sport News"
 ],
 "art": "",
 "ab": true,
@@ -567,13 +544,25 @@
 "q": "fest"
 },
 {
+"s": "2027-01-05T19:20Z",
+"l": "Premier League",
+"g": "Dienstags-Konferenz",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-05T19:30Z",
 "l": "Premier League",
 "g": "Brighton & Hove Albion - AFC Bournemouth",
 "c": [
-"Sky"
+"Sky Sport 2"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -582,9 +571,9 @@
 "l": "Premier League",
 "g": "Everton FC - Aston Villa",
 "c": [
-"Sky"
+"Sky Sport 3"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -593,9 +582,9 @@
 "l": "Premier League",
 "g": "FC Arsenal - Brentford F.C.",
 "c": [
-"Sky"
+"Sky Sport 1"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -604,9 +593,9 @@
 "l": "Premier League",
 "g": "Nottingham Forest - Hull City",
 "c": [
-"Sky"
+"Sky Sport 4"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -637,9 +626,9 @@
 "l": "Premier League",
 "g": "Sunderland - FC Liverpool",
 "c": [
-"Sky"
+"Sky Sport Mix"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
