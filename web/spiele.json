@@ -1,34 +1,11 @@
 {
-"stand": "2026-12-30T16:19Z",
+"stand": "2026-12-30T22:15Z",
 "quellen": {
-"openliga": 125,
+"openliga": 128,
 "fest": 77,
 "programm": 37
 },
 "spiele": [
-{
-"s": "2026-12-30T19:00Z",
-"l": "Premier League",
-"g": "Mittwochs-Konferenz",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
-{
-"s": "2026-12-30T19:00Z",
-"l": "Premier League",
-"g": "Vorbericht: Mittwochs-Konferenz",
-"c": [
-"Sky Sport News"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
 {
 "s": "2026-12-30T19:30Z",
 "l": "Premier League",
@@ -2177,6 +2154,39 @@
 "s": "2027-01-25T20:00Z",
 "l": "Premier League",
 "g": "Leeds United - Chelsea FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-29T17:30Z",
+"l": "2. Bundesliga",
+"g": "1. FC Magdeburg - VfL Osnabrück",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-29T17:30Z",
+"l": "2. Bundesliga",
+"g": "SV Darmstadt 98 - Dynamo Dresden",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-29T19:30Z",
+"l": "Bundesliga",
+"g": "FC Augsburg - Eintracht Frankfurt",
 "c": [
 "Sky"
 ],
