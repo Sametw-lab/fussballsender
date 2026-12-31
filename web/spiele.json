@@ -1,88 +1,11 @@
 {
-"stand": "2026-12-30T22:15Z",
+"stand": "2026-12-31T06:55Z",
 "quellen": {
-"openliga": 128,
+"openliga": 121,
 "fest": 77,
-"programm": 37
+"programm": 33
 },
 "spiele": [
-{
-"s": "2026-12-30T19:30Z",
-"l": "Premier League",
-"g": "Coventry City - Brentford F.C.",
-"c": [
-"Sky Sport 5"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T19:30Z",
-"l": "Premier League",
-"g": "Crystal Palace FC - AFC Bournemouth",
-"c": [
-"Sky Sport 4"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T19:30Z",
-"l": "Premier League",
-"g": "Fulham FC - FC Arsenal",
-"c": [
-"Sky Sport 1"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T19:30Z",
-"l": "Premier League",
-"g": "Manchester United FC - Sunderland",
-"c": [
-"Sky Sport 2"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T19:30Z",
-"l": "Premier League",
-"g": "Newcastle United FC - Nottingham Forest",
-"c": [
-"Sky Sport 3"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T20:15Z",
-"l": "Premier League",
-"g": "Aston Villa - FC Liverpool",
-"c": [
-"Sky Sport 6"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
-{
-"s": "2026-12-30T20:15Z",
-"l": "Premier League",
-"g": "Ipswich Town - Chelsea FC",
-"c": [
-"Sky Sport 7"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2026-12-31T17:00Z",
 "l": "Saudi Pro League",
@@ -676,13 +599,25 @@
 "q": "fest"
 },
 {
+"s": "2027-01-06T19:20Z",
+"l": "Premier League",
+"g": "Mittwochs-Konferenz",
+"c": [
+"Sky Sport Premier League",
+"Sky Sport Top Event"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-06T19:30Z",
 "l": "Premier League",
 "g": "Crystal Palace FC - Chelsea FC",
 "c": [
-"Sky"
+"Sky Sport 1"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -691,9 +626,9 @@
 "l": "Premier League",
 "g": "Fulham FC - Tottenham Hotspur FC",
 "c": [
-"Sky"
+"Sky Sport 2"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -702,9 +637,9 @@
 "l": "Premier League",
 "g": "Ipswich Town - Coventry City",
 "c": [
-"Sky"
+"Sky Sport 3"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -735,9 +670,9 @@
 "l": "Premier League",
 "g": "Leeds United - Manchester City",
 "c": [
-"Sky"
+"Sky Sport Mix"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
