@@ -1,34 +1,11 @@
 {
-"stand": "2027-01-01T12:58Z",
+"stand": "2027-01-01T22:22Z",
 "quellen": {
-"openliga": 147,
+"openliga": 155,
 "fest": 77,
 "programm": 38
 },
 "spiele": [
-{
-"s": "2027-01-01T13:55Z",
-"l": "Saudi Pro League",
-"g": "Neom SC - Al-Ahli",
-"c": [
-"Sportdigital"
-],
-"art": "",
-"ab": true,
-"q": "programm"
-},
-{
-"s": "2027-01-01T16:30Z",
-"l": "Saudi Pro League",
-"g": "Al-Nassr - Al-Hilal",
-"c": [
-"DAZN",
-"Sportdigital"
-],
-"art": "",
-"ab": false,
-"q": "fest"
-},
 {
 "s": "2027-01-01T20:00Z",
 "l": "Premier League",
@@ -2413,6 +2390,94 @@
 "g": "VfL Wolfsburg - Hannover 96",
 "c": [
 "Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T14:00Z",
+"l": "Premier League",
+"g": "AFC Bournemouth - Fulham FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T14:00Z",
+"l": "Premier League",
+"g": "Coventry City - Leeds United",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T14:00Z",
+"l": "Premier League",
+"g": "Hull City - Crystal Palace FC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T14:00Z",
+"l": "Premier League",
+"g": "Tottenham Hotspur FC - Sunderland",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T14:30Z",
+"l": "Bundesliga",
+"g": "1. FC Union Berlin - Bayer 04 Leverkusen",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T16:30Z",
+"l": "Bundesliga",
+"g": "Borussia Dortmund - TSG Hoffenheim",
+"c": [
+"DAZN"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T16:30Z",
+"l": "Premier League",
+"g": "Manchester City - FC Arsenal",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T18:30Z",
+"l": "Bundesliga",
+"g": "1. FC Köln - VfB Stuttgart",
+"c": [
+"DAZN"
 ],
 "art": "p",
 "ab": false,
