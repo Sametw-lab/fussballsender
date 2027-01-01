@@ -1,22 +1,11 @@
 {
-"stand": "2026-12-31T16:33Z",
+"stand": "2027-01-01T01:28Z",
 "quellen": {
-"openliga": 141,
+"openliga": 144,
 "fest": 77,
-"programm": 33
+"programm": 38
 },
 "spiele": [
-{
-"s": "2026-12-31T17:00Z",
-"l": "Saudi Pro League",
-"g": "Al-Ittihad - Al-Taawoun",
-"c": [
-"DAZN"
-],
-"art": "",
-"ab": false,
-"q": "fest"
-},
 {
 "s": "2027-01-01T13:55Z",
 "l": "Saudi Pro League",
@@ -677,11 +666,24 @@
 "q": "openliga"
 },
 {
+"s": "2027-01-07T16:00Z",
+"l": "Bundesliga",
+"g": "Matchplan: BMG - FCB",
+"c": [
+"Sky Sport Top Event",
+"Sky Sport Bundesliga"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-07T16:30Z",
 "l": "Saudi Pro League",
 "g": "Al-Fateh - Al-Nassr",
 "c": [
-"DAZN"
+"DAZN",
+"Sportdigital"
 ],
 "art": "",
 "ab": false,
@@ -758,9 +760,10 @@
 "l": "Premier League",
 "g": "Manchester United FC - Newcastle United FC",
 "c": [
-"Sky"
+"Sky Sport Premier League",
+"Sky Sport Top Event"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
@@ -2342,6 +2345,39 @@
 "s": "2027-01-30T15:00Z",
 "l": "Premier League",
 "g": "Newcastle United FC - Brighton & Hove Albion",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-30T17:30Z",
+"l": "Bundesliga",
+"g": "FC Bayern München - FC Schalke 04",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-30T17:30Z",
+"l": "Premier League",
+"g": "Chelsea FC - Nottingham Forest",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-30T19:30Z",
+"l": "2. Bundesliga",
+"g": "FC St. Pauli - Holstein Kiel",
 "c": [
 "Sky"
 ],
