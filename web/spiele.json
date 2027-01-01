@@ -1,7 +1,7 @@
 {
-"stand": "2027-01-01T01:28Z",
+"stand": "2027-01-01T12:58Z",
 "quellen": {
-"openliga": 144,
+"openliga": 147,
 "fest": 77,
 "programm": 38
 },
@@ -2378,6 +2378,39 @@
 "s": "2027-01-30T19:30Z",
 "l": "2. Bundesliga",
 "g": "FC St. Pauli - Holstein Kiel",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T12:30Z",
+"l": "2. Bundesliga",
+"g": "1. FC Heidenheim 1846 - Hertha BSC",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T12:30Z",
+"l": "2. Bundesliga",
+"g": "Karlsruher SC - 1. FC Kaiserslautern",
+"c": [
+"Sky"
+],
+"art": "p",
+"ab": false,
+"q": "openliga"
+},
+{
+"s": "2027-01-31T12:30Z",
+"l": "2. Bundesliga",
+"g": "VfL Wolfsburg - Hannover 96",
 "c": [
 "Sky"
 ],
