@@ -1,23 +1,11 @@
 {
-"stand": "2027-01-01T22:22Z",
+"stand": "2027-01-02T06:50Z",
 "quellen": {
-"openliga": 155,
+"openliga": 154,
 "fest": 77,
-"programm": 38
+"programm": 40
 },
 "spiele": [
-{
-"s": "2027-01-01T20:00Z",
-"l": "Premier League",
-"g": "Leeds United - Everton FC",
-"c": [
-"Sky Sport Premier League",
-"Sky Sport Top Event"
-],
-"art": "",
-"ab": false,
-"q": "openliga"
-},
 {
 "s": "2027-01-02T11:30Z",
 "l": "Serie A",
@@ -749,21 +737,36 @@
 "l": "Saudi Pro League",
 "g": "Al-Ahli - Al-Diriyah",
 "c": [
-"DAZN"
+"DAZN",
+"Sportdigital"
 ],
 "art": "",
 "ab": false,
 "q": "fest"
 },
 {
+"s": "2027-01-08T18:30Z",
+"l": "Bundesliga",
+"g": "Sky Sport Fantasy: BVB - M05",
+"c": [
+"Sky Sport Bundesliga 2"
+],
+"art": "",
+"ab": true,
+"q": "programm"
+},
+{
 "s": "2027-01-08T19:30Z",
 "l": "Bundesliga",
 "g": "Borussia Dortmund - 1. FSV Mainz 05",
 "c": [
-"Sky",
-"Sat.1"
+"Sky Sport Top Event",
+"Sat.1",
+"Sky Sport Bundesliga",
+"Sky Sport Bundesliga 1",
+"Sky Sport News"
 ],
-"art": "p",
+"art": "",
 "ab": false,
 "q": "openliga"
 },
